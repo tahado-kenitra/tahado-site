@@ -1,0 +1,333 @@
+ممتاز! هذا هو المحتوى الكامل لموقعك من Enter.pro؛ لقد أعدتُ بناءه لك بالكامل بنفس الأقسام والباقات والأسعار والتفاصيل التفاعلية (بما في ذلك كتابة بطاقة الإهداء الحية ومشاهدتها قبل الطلب، واختيار المناسبة، ونموذج "اقترح هديتك"، وربط كل طلب مباشرة بالواتساب) بتصميم فاخر يعمل فوراً على Netlify.
+
+خطوات تفعيل التصميم الجديد (دقيقة واحدة):
+
+1. افتح المفكرة (Notepad) على حاسوبك، والصق فيها كامل الكود التالي:
+html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تهادوا تحابوا | هدايا مغربية، بلمسة شخصية</title>
+  <script src="https://tailwindcss.com"></script>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    body { font-family: 'Cairo', sans-serif; background-color: #FAF8F5; color: #292524; }
+    .font-serif-ar { font-family: 'Amiri', serif; }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-200 selection:text-amber-950">
+
+  <!-- شريط التنقل -->
+  <header class="sticky top-0 z-50 bg-[#FAF8F5]/90 backdrop-blur-md border-b border-stone-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-amber-800 text-amber-50 flex items-center justify-center text-xl shadow-sm">🎁</div>
+        <div>
+          <span class="block text-xl font-extrabold text-stone-900 leading-none">تهادوا تحابوا</span>
+          <span class="text-xs text-amber-700 font-semibold">هدايا مغربية · القنيطرة</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-bold text-stone-600">
+        <a href="#top" class="hover:text-amber-800 transition">الرئيسية</a>
+        <a href="#packages" class="hover:text-amber-800 transition">الباقات</a>
+        <a href="#occasions" class="hover:text-amber-800 transition">المناسبات</a>
+        <a href="#custom-gift" class="hover:text-amber-800 transition">اقترح هديتك</a>
+        <a href="#how-it-works" class="hover:text-amber-800 transition">تتبّع طلبك</a>
+      </nav>
+
+      <a href="#packages" class="bg-amber-800 hover:bg-amber-900 text-white text-sm font-bold px-5 py-2.5 rounded-full shadow-sm transition">
+        اطلب هديتك
+      </a>
+    </div>
+  </header>
+
+  <!-- القسم الرئيسي (Hero) -->
+  <section id="top" class="relative overflow-hidden py-14 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      
+      <!-- النص الترحيبي -->
+      <div class="lg:col-span-7 space-y-6 text-center lg:text-right">
+        <span class="inline-flex items-center gap-2 bg-amber-100/80 text-amber-900 text-xs font-bold px-4 py-1.5 rounded-full border border-amber-200">
+          ✨ هدايا مغربية، بلمسة شخصية
+        </span>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-stone-900 leading-tight">
+          هديّة تُشبه <span class="text-amber-800">من تُحبّ</span>
+        </h1>
+        <p class="text-lg text-stone-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+          صُناديق مختارة بعناية، نخصّصها باسمك ورسالتك، ونغلّفها لتصل إلى قلب من تحبّ في جميع مدن المغرب.
+        </p>
+
+        <div class="flex flex-wrap justify-center lg:justify-start gap-4 pt-2">
+          <a href="#packages" class="bg-stone-900 hover:bg-amber-800 text-white font-bold px-8 py-3.5 rounded-xl shadow-md transition">
+            تسوّق الباقات
+          </a>
+          <a href="#custom-gift" class="bg-white hover:bg-stone-100 text-stone-900 border border-stone-300 font-bold px-8 py-3.5 rounded-xl transition">
+            اقترح هديتك
+          </a>
+        </div>
+
+        <p class="text-xs sm:text-sm text-stone-500 font-medium pt-2">
+          🚚 توصيل من 24 إلى 72 ساعة · 💳 الدفع عند الاستلام أو تحويل بنكي
+        </p>
+
+        <!-- المميزات الثلاث السريعة -->
+        <div class="grid grid-cols-3 gap-3 pt-4 border-t border-stone-200/80 text-xs sm:text-sm font-bold text-stone-700">
+          <div class="flex items-center justify-center lg:justify-start gap-2">
+            <span class="text-amber-700">✓</span> توصيل لجميع المدن
+          </div>
+          <div class="flex items-center justify-center lg:justify-start gap-2">
+            <span class="text-amber-700">✓</span> بطاقة إهداء مخصّصة
+          </div>
+          <div class="flex items-center justify-center lg:justify-start gap-2">
+            <span class="text-amber-700">✓</span> صورة هديتك بعد التغليف
+          </div>
+        </div>
+      </div>
+
+      <!-- معاينة الصندوق وبطاقة الإهداء التفاعلية -->
+      <div class="lg:col-span-5">
+        <div class="bg-gradient-to-br from-amber-100 via-stone-100 to-amber-50 p-6 sm:p-8 rounded-3xl border border-amber-200/80 shadow-lg relative">
+          <div class="text-center mb-6">
+            <div class="w-24 h-24 mx-auto bg-white rounded-2xl shadow-sm flex items-center justify-center text-5xl mb-3 border border-amber-100">
+              🎀
+            </div>
+            <p class="text-xs text-stone-500">صندوق هدايا مغربي مغلّف بشريط ذهبي إلى جانب بطاقة إهداء</p>
+          </div>
+
+          <!-- بطاقة الإهداء الحية -->
+          <div class="bg-[#FFFDF9] border-2 border-amber-300/70 rounded-2xl p-6 shadow-inner text-center space-y-3">
+            <span class="text-[11px] uppercase tracking-wider text-amber-700 font-bold block">معاينة بطاقة الإهداء</span>
+            <p id="card-to-preview" class="font-serif-ar text-2xl text-stone-800 font-bold">إلى من أحبّ</p>
+            <p id="card-msg-preview" class="font-serif-ar text-xl text-stone-600 italic leading-relaxed">كل عام وأنت أجمل ما في أيامي.</p>
+          </div>
+
+          <!-- حقول تخصيص البطاقة مباشرة -->
+          <div class="mt-5 space-y-2.5 bg-white/80 p-4 rounded-2xl border border-stone-200/60">
+            <p class="text-xs font-bold text-stone-700">جرّب كتابة بطاقتك الآن:</p>
+            <input id="input-to" type="text" placeholder="اسم المُهدى إليه (مثلاً: إلى أمي الغالية)" oninput="updateCard()" class="w-full text-sm px-3 py-2 rounded-lg border border-stone-200 focus:outline-none focus:border-amber-700" />
+            <input id="input-msg" type="text" placeholder="رسالتك الخاصة..." oninput="updateCard()" class="w-full text-sm px-3 py-2 rounded-lg border border-stone-200 focus:outline-none focus:border-amber-700" />
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- اختر المناسبة -->
+  <section id="occasions" class="py-16 bg-white border-y border-stone-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+        <div>
+          <h2 class="text-3xl font-extrabold text-stone-900">اختر المناسبة</h2>
+          <p class="text-stone-500 mt-1">لكل مناسبة هدية تليق بها.</p>
+        </div>
+        <a href="#packages" class="text-amber-800 font-bold text-sm hover:underline">كل المناسبات ←</a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+        <a href="#packages" class="group p-6 rounded-2xl bg-[#FAF8F5] hover:bg-amber-50 border border-stone-200/80 hover:border-amber-300 transition">
+          <div class="text-3xl mb-3">🌙</div>
+          <h3 class="font-extrabold text-stone-900 group-hover:text-amber-800">رمضان</h3>
+          <p class="text-xs text-stone-500 mt-1">صُناديق تمر وحلويات وسهرات</p>
+        </a>
+        <a href="#packages" class="group p-6 rounded-2xl bg-[#FAF8F5] hover:bg-amber-50 border border-stone-200/80 hover:border-amber-300 transition">
+          <div class="text-3xl mb-3">✨</div>
+          <h3 class="font-extrabold text-stone-900 group-hover:text-amber-800">العيد</h3>
+          <p class="text-xs text-stone-500 mt-1">فرحة العيد بصندوق أنيق</p>
+        </a>
+        <a href="#packages" class="group p-6 rounded-2xl bg-[#FAF8F5] hover:bg-amber-50 border border-stone-200/80 hover:border-amber-300 transition">
+          <div class="text-3xl mb-3">💍</div>
+          <h3 class="font-extrabold text-stone-900 group-hover:text-amber-800">خطوبة وزفاف</h3>
+          <p class="text-xs text-stone-500 mt-1">هدايا للمناسبات الكبيرة</p>
+        </a>
+        <a href="#packages" class="group p-6 rounded-2xl bg-[#FAF8F5] hover:bg-amber-50 border border-stone-200/80 hover:border-amber-300 transition">
+          <div class="text-3xl mb-3">👶</div>
+          <h3 class="font-extrabold text-stone-900 group-hover:text-amber-800">مولود جديد</h3>
+          <p class="text-xs text-stone-500 mt-1">هدايا ترحيب بقدوم الصغير</p>
+        </a>
+        <a href="#packages" class="group p-6 rounded-2xl bg-[#FAF8F5] hover:bg-amber-50 border border-stone-200/80 hover:border-amber-300 transition">
+          <div class="text-3xl mb-3">🎓</div>
+          <h3 class="font-extrabold text-stone-900 group-hover:text-amber-800">نجاح وتخرّج</h3>
+          <p class="text-xs text-stone-500 mt-1">تكريم يستحق أن يُحتفى به</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- الأكثر طلباً وباقات الموسم -->
+  <section id="packages" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+    
+    <!-- الأكثر طلباً -->
+    <div>
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+        <div>
+          <h2 class="text-3xl font-extrabold text-stone-900">الأكثر طلباً</h2>
+          <p class="text-stone-500 mt-1">باقات اختارها زبائننا أكثر من غيرها.</p>
+        </div>
+        <span class="text-sm font-bold text-amber-800">كل الباقات</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- باقة همسة -->
+        <div class="bg-white rounded-3xl border border-stone-200/80 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+          <div class="h-56 bg-amber-50 relative flex flex-col items-center justify-center p-6 text-center">
+            <span class="absolute top-4 right-4 bg-amber-800 text-white text-xs font-bold px-3 py-1 rounded-full">الأكثر طلباً</span>
+            <span class="text-6xl mb-2">🍫</span>
+            <p class="text-xs text-stone-500">صندوق هدايا كريمي فيه شوكولاتة وحلويات مصغّرة بشريط ذهبي</p>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+يُرجى استخدام الرمز البرمجي بحذر.
+شوكولاتة وحلويات مغربية
+
+همسة
+280 د.م.
+
+
+
+اطلب باقة همسة
+
+
+الأكثر طلباً
+🌸
+صندوق هدايا وردي ناعم فيه عطر وكريم مرطب وصابون طبيعي
+عناية وعطر بلمسة نسائية
+
+وردة
+450 د.م.
+
+
+
+اطلب باقة وردة
+
+
+الأكثر طلباً
+🕯️
+صندوق خشبي فاخر فيه شموع وعطر وبطاقة مذهبة للخطوبة
+للخطوبة والزفاف
+
+شوق
+590 د.م.
+
+
+
+اطلب باقة شوق
+
+
+
+
+باقات الموسم
+هدايا جاهزة لحلول المناسبة.
+باقة الموسم
+🏮
+باقة رمضان فيها تمر وحلويات وشاي وفانوس صغير
+باقة رمضان
+
+ضياء
+350 د.م.
+
+
+
+اطلب باقة ضياء
+
+
+الأكثر طلباً
+🎁
+صندوق هدايا كريمي فيه شوكولاتة وحلويات مصغّرة بشريط ذهبي
+شوكولاتة وحلويات مغربية
+
+همسة
+280 د.م.
+
+
+
+اطلب باقة همسة
+
+
+الأكثر طلباً
+💐
+صندوق هدايا وردي ناعم فيه عطر وكريم مرطب وصابون طبيعي
+عناية وعطر بلمسة نسائية
+
+وردة
+450 د.م.
+
+
+
+اطلب باقة وردة
+
+
+
+
+كيف تصل هديتك؟
+ثلاث خطوات، ونعتني بالباقي.
+01
+اختر وخصّص
+اختر الباقة، اكتب الاسم والرسالة، وشاهد بطاقة الإهداء قبل الشراء.
+02
+نغلّف ونصوّر
+نغلّف هديتك بعناية ونرفع صورة لها في صفحة الطلب.
+03
+نوصّل ونطمئنك
+نسلّمها لشركة التوصيل ونحدّث الحالة إلى أن تصل.
+هدية على مقاسك
+لم تجد هديتك؟ اقترحها لنا
+أخبرنا بالمناسبة والميزانية والهدية التي تتخيّلها، ونرسل لك عرضاً بسعر نهائي.
+1
+تصف الفكرة وتضيف صورة مرجعية
+
+
+2
+نرسل عرض سعر بعد المراجعة
+
+
+3
+توافق على العرض ثم نبدأ التجهيز
+
+
+أرسل تفاصيل هديتك المقترحة
+المناسبة
+الميزانية التقريبية (بالدرهم)
+وصف الهدية التي تتخيّلها
+اقترح هديتك عبر واتساب
+
+
+تهادوا تحابوا
+هدايا مغربية مختارة، تُخصَّص وتُغلَّف لتُهدى.
+تصفّح
+• الباقات
+• المناسبات
+• اقترح هديتك
+المساعدة
+• تتبّع طلبك
+• إتمام الطلب
+التوصيل
+نوصّل إلى جميع مدن المغرب خلال 24 إلى 72 ساعة، مع تتبّع لحالة الطلب.
+الدفع
+الدفع عند الاستلام أو تحويل بنكي مع رفع وصل التحويل.
+© 2026 تهادوا تحابوا — جميع الحقوق محفوظة.
+
+// ضع رقم الواتساب الخاص بك هنا بصيغة دولية بدون + (مثلاً: 212612345678)
+const WHATSAPP_NUMBER = "212725538859";
+function updateCard() {
+const toVal = document.getElementById('input-to').value.trim();
+const msgVal = document.getElementById('input-msg').value.trim();
+document.getElementById('card-to-preview').textContent = toVal || "إلى من أحبّ";
+document.getElementById('card-msg-preview').textContent = msgVal || "كل عام وأنت أجمل ما في أيامي.";
+}
+function orderPackage(name, price) {
+const toVal = document.getElementById('input-to').value.trim() || "غير محدد";
+const msgVal = document.getElementById('input-msg').value.trim() || "الرسالة الافتراضية";
+const text = السلام عليكم، أرغب في طلب باقة من متجر تهادوا تحابوا:\n- الباقة: ${name} (${price})\n- بطاقة الإهداء إلى: ${toVal}\n- نص الرسالة: ${msgVal};
+window.open(https://wa.me{WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}, '_blank');
+}
+function sendCustomGift() {
+const occ = document.getElementById('custom-occasion').value.trim() || "غير محددة";
+const bud = document.getElementById('custom-budget').value.trim() || "غير محددة";
+const desc = document.getElementById('custom-desc').value.trim() || "بدون وصف إضافي";
+const text = السلام عليكم، أود اقتراح هدية خاصة:\n- المناسبة: ${occ}\n- الميزانية: ${bud}\n- التفاصيل: ${desc};
+window.open(https://wa.me{WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}, '_blank');
+}
